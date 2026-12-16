@@ -22,6 +22,7 @@ BuildRequires:	Qt6Core-devel
 BuildRequires:	Qt6DBus-devel
 BuildRequires:	Qt6Gui-devel
 BuildRequires:	Qt6Multimedia-devel
+BuildRequires:	Qt6MultimediaQuick
 BuildRequires:	Qt6Network-devel
 BuildRequires:	Qt6NetworkAuth-devel
 BuildRequires:	Qt6Qml-devel
